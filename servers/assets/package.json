@@ -1,0 +1,16 @@
+{
+  "name": "lumina-assets-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Lumina asset-generation MCP server: text/image -> 3D meshes, textures, and audio, downloaded straight into the engine asset folder.",
+  "bin": {
+    "lumina-assets": "index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}

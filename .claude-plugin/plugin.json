@@ -1,0 +1,46 @@
+{
+  "name": "lumina",
+  "description": "Lovable for game dev — turn natural language into working Unity & Unreal Engine 5 games. Orchestrates open-source engine MCP servers + AI asset generation behind a plan→generate→build→verify→playtest loop.",
+  "version": "0.1.0",
+  "author": {
+    "name": "QuantGens",
+    "email": "tech@quantgens.ai"
+  },
+  "license": "MIT",
+  "keywords": [
+    "game-development",
+    "unity",
+    "unreal-engine",
+    "ue5",
+    "ai",
+    "asset-generation",
+    "mcp"
+  ],
+  "userConfig": {
+    "MESHY_API_KEY": {
+      "type": "string",
+      "title": "Meshy API key",
+      "description": "API key for Meshy (text/image -> 3D mesh generation). Get one at https://www.meshy.ai/",
+      "required": false
+    },
+    "TRIPO_API_KEY": {
+      "type": "string",
+      "title": "Tripo 3D API key",
+      "description": "API key for Tripo 3D (fast text/image -> 3D, alternative to Meshy). Get one at https://www.tripo3d.ai/",
+      "required": false
+    },
+    "ELEVENLABS_API_KEY": {
+      "type": "string",
+      "title": "ElevenLabs API key",
+      "description": "API key for ElevenLabs (sound effects / voice / music generation).",
+      "required": false
+    },
+    "ASSET_PROVIDER": {
+      "type": "string",
+      "title": "Preferred 3D provider",
+      "description": "Preferred 3D asset provider when multiple keys are present: 'meshy' or 'tripo'.",
+      "default": "meshy",
+      "required": false
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "lumina-assets": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/servers/assets/index.js"],
+      "env": {
+        "MESHY_API_KEY": "${user_config.MESHY_API_KEY}",
+        "TRIPO_API_KEY": "${user_config.TRIPO_API_KEY}",
+        "ELEVENLABS_API_KEY": "${user_config.ELEVENLABS_API_KEY}",
+        "ASSET_PROVIDER": "${user_config.ASSET_PROVIDER}",
+        "LUMINA_CACHE_DIR": "${CLAUDE_PLUGIN_DATA}/asset-cache"
+      }
+    },
+    "unity": {
+      "command": "uvx",
+      "args": ["unity-mcp-server"]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "monitors": [
+    {
+      "name": "unity-editor-log",
+      "description": "Streams errors, warnings, and exceptions from the Unity Editor log so compile/runtime problems reach the agent automatically.",
+      "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/tail-unity-log.mjs\""
+    }
+  ]
+}

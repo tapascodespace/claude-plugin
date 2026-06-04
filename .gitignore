@@ -1,0 +1,18 @@
+# Lumina plugin repo .gitignore
+
+# Node deps for the bundled asset MCP server
+servers/assets/node_modules/
+node_modules/
+
+# Plugin runtime data / asset cache (CLAUDE_PLUGIN_DATA)
+.lumina-cache/
+**/asset-cache/
+
+# Logs / temp
+*.log
+.DS_Store
+Thumbs.db
+
+# Local secrets — never commit API keys
+.env
+.env.local
