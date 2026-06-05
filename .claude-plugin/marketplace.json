@@ -1,0 +1,24 @@
+{
+  "name": "lumina-marketplace",
+  "owner": {
+    "name": "QuantGens",
+    "email": "tech@quantgens.ai"
+  },
+  "metadata": {
+    "description": "Lumina — Lovable for game dev. Build Unity & Unreal games from natural language inside Claude Code.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "lumina",
+      "source": "./",
+      "description": "Turn natural language into working Unity (and soon Unreal) games — plan, generate code & AI assets, build, self-correct, and playtest, all from Claude Code.",
+      "version": "0.1.0",
+      "author": {
+        "name": "QuantGens",
+        "email": "tech@quantgens.ai"
+      },
+      "keywords": ["game-development", "unity", "unreal-engine", "ai", "mcp"]
+    }
+  ]
+}

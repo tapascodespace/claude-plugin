@@ -33,23 +33,31 @@ open-source engine MCP servers and AI asset-generation APIs behind a single loop
 - Optional API keys (set when enabling the plugin): `MESHY_API_KEY` or `TRIPO_API_KEY` for 3D,
   `ELEVENLABS_API_KEY` for SFX. Without them, Lumina falls back to primitive placeholder assets.
 
-## Install / run (local dev)
+## Install (2 commands)
 
-```bash
-# 1. Install the asset server's dependency
-cd servers/assets && npm install && cd ../..
+Lumina installs through Claude Code's plugin marketplace — no downloading, no `npm install`.
+Full step-by-step (including for non-coders) in **[INSTALL.md](INSTALL.md)**.
 
-# 2. Load the plugin into Claude Code for development
-claude --plugin-dir .
-
-# 3. Validate the plugin
-claude plugin validate .
+```
+/plugin marketplace add tapascodespace/claude-plugin
+/plugin install lumina
 ```
 
 Then, with a Unity project open:
 
 ```
 /lumina:new-game a 3D collect-the-coins prototype
+```
+
+> The bundled `lumina-assets` MCP server has **zero dependencies** — it implements the MCP stdio
+> protocol directly, so it runs the moment the plugin is installed (only Node.js 18+ is required on
+> the machine for AI asset generation).
+
+### Local development
+
+```
+claude --plugin-dir .      # load this working copy without installing
+claude plugin validate .   # validate the manifest
 ```
 
 The orchestrator will scaffold (if needed), generate a coin mesh, add a player controller + score

@@ -10,7 +10,6 @@
   "engines": {
     "node": ">=18"
   },
-  "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.0.0"
-  }
+  "comment": "Zero runtime dependencies — the MCP stdio transport is implemented directly in index.js so the plugin works immediately after a marketplace install, with no npm install step.",
+  "dependencies": {}
 }
