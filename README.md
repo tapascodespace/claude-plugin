@@ -39,7 +39,7 @@ Lumina installs through Claude Code's plugin marketplace — no downloading, no 
 Full step-by-step (including for non-coders) in **[INSTALL.md](INSTALL.md)**.
 
 ```
-/plugin marketplace add tapascodespace/claude-plugin
+/plugin marketplace add https://github.com/tapascodespace/claude-plugin.git
 /plugin install lumina
 ```
 

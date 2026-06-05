@@ -19,7 +19,7 @@ Open it once and sign in. When you can type a message to Claude in a terminal or
 In Claude Code, paste this and press Enter:
 
 ```
-/plugin marketplace add tapascodespace/claude-plugin
+/plugin marketplace add https://github.com/tapascodespace/claude-plugin.git
 ```
 
 This tells Claude Code where to find Lumina. (It reads the marketplace listing from the GitHub repo —
@@ -76,8 +76,8 @@ Lumina will ask a couple of quick questions, show you a one-page plan to approve
 
 - **"command not found" for `/plugin`** → You're not in Claude Code, or it's an older version.
   Update Claude Code.
-- **The marketplace add didn't find Lumina** → Re-run `/plugin marketplace add tapascodespace/claude-plugin`
-  exactly (it's case-sensitive).
+- **The marketplace add didn't find Lumina** → Re-run the full URL exactly:
+  `/plugin marketplace add https://github.com/tapascodespace/claude-plugin.git`
 - **Asset generation says "no provider configured"** → You haven't added an API key (Step 4). That's
   optional; everything else still works.
 - **Unity commands do nothing** → Make sure the Unity Editor is open with the unity-mcp package
